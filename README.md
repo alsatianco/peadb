@@ -298,6 +298,10 @@ docs/             Architecture, compatibility, and design-decision records
 artifacts/        Benchmark results and performance baselines
 ```
 
+## Author
+
+PeaDB is a project by Duc Nguyen. He also writes at [Alsatian](https://alsatian.co/about), his personal notebook of links and thoughts on technology and everyday life.
+
 ## License
 
 [MIT](LICENSE) © 2026 alsatianco
